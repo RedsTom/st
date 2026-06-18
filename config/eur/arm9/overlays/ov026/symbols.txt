@@ -2863,8 +2863,8 @@ data_ov026_0213855c kind:data(any) addr:0x0213855c
 _ZTV19data_ov026_0213855c kind:data(any) addr:0x0213855c ambiguous
 _ZTV19data_ov026_02138578 kind:data(any) addr:0x02138578
 _ZTV19data_ov026_02138594 kind:data(any) addr:0x02138594 ambiguous
-_ZTV19data_ov026_021385dc kind:data(any) addr:0x021385dc
-_ZTV19data_ov026_02138600 kind:data(any) addr:0x02138600
+_ZTV19ActorProfileUnkTRSG kind:data(any) addr:0x021385dc
+_ZTV12ActorUnkTRSG kind:data(any) addr:0x02138600
 data_ov026_0213865c kind:data(any) addr:0x0213865c
 data_ov026_02138664 kind:data(any) addr:0x02138664
 data_ov026_0213867c kind:data(any) addr:0x0213867c

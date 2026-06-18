@@ -20,7 +20,7 @@ public:
 class ActorUnkTRSG : public Actor {
 public:
     /* 00 (base) */
-    /* 94 */
+    /* 94 */ unk32 mUnk_94;
 
     ActorUnkTRSG();
 
